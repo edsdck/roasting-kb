@@ -2,6 +2,13 @@
 
 Every change the Builder makes to the knowledge base, newest first.
 
+## 2026-12-08 — Fixes: brewing ruled out, next step is a different green
+- **CORRECT** [Experiments](skywalker/experiments.md) — was: next step "a reference tasting (no roasting)" against a bought light roast, to tell the coffee from the tasting → now: one roast of a different, fresh-crop green from another supplier on the id46 plan, with the plan written out and an if/then table. Reason: the owner drinks store-bought coffee on the same setup and it tastes clearly different, so brewing is not the cause.
+- **CORRECT** [Findings](skywalker/findings.md) and [id46 details](skywalker/findings-detail.md#id46-colombia-2026-11-22-the-cleaning-roast) — was: still open "how you taste" → now: brewing ruled out; the open causes are the green coffee and the first part of the profile. The V60 vs side-by-side difference stays as a note on comparing roasts with one brew.
+- **EXTEND** [Experiments — background § 12](skywalker/experiments-detail.md#12-reference-tasting-is-it-the-coffee-or-the-tasting-added-build-15) — marked not needed; § 13 is the next step.
+- **CORRECT** [Defects § Skywalker](kb/defects.md) — was: "Still open: … the tasting itself. The next check is a blind cup against a good bought light roast" → now: still open are the green and the profile; the next check is a different green on the same plan.
+- **EXTEND** `gaps.md` — item 18: the tasting and water angle dropped to low priority; the two owner questions about the tasting brew and the store-bought coffee removed.
+
 ## 2026-12-08 — Build 15: blind tasting, cleaning roast id46
 Sources integrated: none (no new sources) · Roasts parsed: 1 new (id46) · Cupping notes: 1 new file (id46, covering the 2026-11-29 blind tasting of id44/id45/id46 and a 2026-12-08 V60)
 - **ROASTS** [findings](skywalker/findings-detail.md#id46-colombia-2026-11-22-the-cleaning-roast) — id46 (Colombia, first roast after a deep clean, id44's plan) added: first crack 8:29 (id44 8:25), development 1:29, +11.1 °C above first crack, loss 14.0 %. Third run of the plan (n = 3), and the clean drum ran the same.

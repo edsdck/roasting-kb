@@ -9,18 +9,16 @@
     - **The blind tasting (2026-11-29) ruled two things out:**
         - **The dirty roaster.** id46 (after a deep clean) tasted like id44 (before), both more acidic than id45 and citrus-ish.
         - **A longer finish.** id45 (2:14) tasted different from the two 1:30 roasts, with less acidity, but it was no better and still "infamous".
-    - **Also ruled out earlier:** your brewing (store-bought coffee tastes right on the same setup), grind, storage, cooling and charred beans.
+    - **Also ruled out:** your brewing (the store-bought coffee you drink on the same setup tastes clearly different), grind, storage, cooling and charred beans. So the flavour is in your coffee.
     - **Still open:**
         - **The green coffee.** Both coffees could share a problem, such as age, storage or supplier.
         - **The first part of the profile.** Every recent roast starts the same way (charge ~180 °C, 70 → 80 % heater, first crack ~8:30 at ~181 °C).
-        - **How you taste.** Twice a V60 read better than the side-by-side tasting (id43, id46).
     - **Your plan is very repeatable:** id46 reached first crack within 4 s and dropped within 2 s of id44 (n = 3 with id42).
 
 ## Do next
 
-1. **A reference tasting, no roasting needed:** your roast blind beside a good bought light roast, with the same brew. It tells whether the "infamous" flavour belongs to your coffee or to how you taste. → [What to do next](experiments.md)
-2. **Then one roast of a different green coffee** on the same plan, if the bought coffee tastes clean.
-3. **Log the basics every roast:** roasted weight, how you marked first crack, the brew used for each tasting, rest days, and the green's supplier and purchase date. → [Checklist](experiments.md#every-roast-log-these)
+1. **Roast a different green coffee on the id46 plan:** fresh crop, another supplier, nothing else changed. Taste it blind beside id46. Clean means the green was the problem; still "infamous" means the roast. → [What to do next](experiments.md)
+2. **Log the basics every roast:** roasted weight, how you marked first crack, the brew used for each tasting, rest days, and the green's supplier and purchase date. → [Checklist](experiments.md#every-roast-log-these)
 
 ## Cupped roasts
 
@@ -42,7 +40,7 @@
 - **The "infamous" flavour is not about development or cleanliness.** It shows up from 0:41 to 2:14, from +6 to +17 °C above first crack, in a natural and a washed coffee, before and after a deep clean.
 - **Shorter vs longer:** the shorter roast lost both times at 1:00 vs 1:30 (id41 vs id42, id39 vs id43, not blind). Going further, from 1:30 to 2:14 blind, gave a different cup but not a better one. So past about 1:30, development is not your lever.
 - **Your blind tasting can tell roasts apart:** you picked out id45 and put id44 with id46. When two cups taste alike, that result means something.
-- **The brew changes the verdict:** id43 and id46 both tasted better on a V60 than in the side-by-side tasting. Use one brew for every comparison and write down which.
+- **The brew changes how your roasts compare:** id43 and id46 both tasted better on a V60 than in the side-by-side tasting. It doesn't explain the flavour (store-bought coffee tastes clearly different on the same setup), but use one brew for every comparison and write down which.
 - **Rest changes the cup,** in different directions: id42 calmed down over days 1–4 and lost acidity by day 9, while id43 got fruitier between day 3 and day 10.
 
 ## Blind tasting result: id44, id45, id46

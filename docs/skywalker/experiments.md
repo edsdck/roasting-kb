@@ -7,28 +7,29 @@
 - **Cleaning the roaster didn't change the cup.** id46 (after cleaning) tasted like id44 (before).
 - **A longer finish didn't fix it.** id45 (2:14) tasted different, with less acidity, but it was no better and still "infamous".
 
-Both are useful answers: two suspects are gone. What's left is the green coffee, the first part of your profile, or how you taste. The next step separates those, starting with the one that needs no roasting.
+Both are useful answers: two suspects are gone. Your brewing is not one either: the store-bought coffee you drink on the same setup tastes clearly different. So the flavour is in your coffee, and what's left is **the green** or **the first part of your profile**. The next roast separates those two.
 
-## Next: a reference tasting (no roasting)
+## Next: one roast of a different green coffee
 
-**The question:** is the "infamous" flavour in *your* coffee, or does it show up in any light roast the way you taste?
+**The question:** is the "infamous" flavour in the green you have been buying, or in the way you roast?
 
-1. **Buy one good light-roast washed coffee** from a roaster you trust, roasted 1–3 weeks ago. A Colombian is ideal. The coffee you already know tastes right on your setup works too, if it is a light roast.
-2. **Brew it beside id46** (or id44), blind, with your second taster. Use **the same brew for both**: the V60, since your roasts read better on it. Write down grind, dose, water temperature and time.
-3. **Taste hot, then again at about 10 minutes and when cool.** For each cup, note whether the "infamous" flavour is there, and try to name what it is like: ashy/smoky, papery, woody/hay, rubbery, vegetal, or burnt sugar.
+1. **Buy a different, fresh-crop washed coffee from another supplier.** Ask for the crop year and write it down.
+2. **Roast it with the id46 plan** and change nothing else:
+   * Charge 180 w/ 70% heater and 40% air
+   * Increase heater to 80% @ BT 90 °C (just after TP)
+   * Increase AIR to 50% @ BT 148 °C
+   * Decrease heater to 70% @ BT 154 °C
+   * Decrease heater to 65% @ BT 177 °C
+   * Increase AIR to 70% @ 1C
+   * Decrease heater to 48% @ 1C + 0:15
+   * Decrease heater to 30% @ 1C + 0:35
+   * Dev = 1:30, drop
+3. **Rest it 10–14 days and taste it beside id46** (or what's left of the Colombia), blind, with the same brew for both. Note whether the "infamous" flavour is there, and try to name what it is like: ashy/smoky, papery, woody/hay, rubbery, vegetal, or burnt sugar.
 
 | If you find… | It means… |
 |---|---|
-| The bought coffee is clean and yours is "infamous" | It is in your coffee: the green or the roast. Go to the next step. |
-| Both have it | It is in the tasting: water, brew or the cups. Look there before roasting more. |
-| You can't tell them apart | Your roasts are fine. Then the issue is flavour clarity, not a fault. |
-
-## Then: one roast of a different green coffee
-
-Only if the bought coffee tasted clean. Roast a **different, fresh-crop washed coffee from another supplier** with the id46 plan, changing nothing else. Taste it blind beside id46 at the same rest (10–14 days), same brew.
-
-- The new coffee is clean → **the green was the problem** (both earlier coffees could share age, storage or supplier). Ask your supplier for the crop year.
-- The new coffee has it too → **it is the roast itself**. The next test is a profile change: a hotter charge with lower power and small steps ([idea 7](experiments-detail.md#7-charge-hotter-lower-power-does-it-remove-doneastringent-notes)).
+| The new coffee is clean | **The green was the problem.** Both earlier coffees could share age, storage or supplier. |
+| The new coffee has it too | **It is the roast itself.** Next, change the first part of the profile: a hotter charge with lower power and small steps ([idea 7](experiments-detail.md#7-charge-hotter-lower-power-does-it-remove-doneastringent-notes)). |
 
 ## Every roast: log these
 
@@ -41,7 +42,7 @@ Only if the bought coffee tasted clean. Roast a **different, fresh-crop washed c
 
 ## Already done
 
-- **Your brewing is fine:** store-bought coffee tastes right on your setup, and a coarser grind only added acidity (id40).
+- **Your brewing is fine:** the store-bought coffee you drink on the same setup tastes clearly different, and a coarser grind only added acidity (id40).
 - **Your roast is repeatable:** id44 and id46 reproduced id42, with first crack within 4 s of each other.
 - **Cleaning the roaster:** no change in the cup (id46 vs id44, blind). Keep cleaning it as maintenance.
 - **1:30 vs 2:14 development:** different cups, neither better, both "infamous" (id44 vs id45, blind). Stay at about 1:30.
@@ -51,7 +52,7 @@ Only if the bought coffee tasted clean. Roast a **different, fresh-crop washed c
 
 Not urgent; each needs two roasts that differ in one thing only.
 
-- **A hotter charge with lower power** [S0026](../sources/S0026-home-barista-kaleido-m10-astringent-roasts.md) [S0043](../sources/S0043-osorio-2022-cenicafe-initial-roast-temperature-sensory-quality.md). The first profile change to try if the different green still tastes "infamous". [Details](experiments-detail.md#7-charge-hotter-lower-power-does-it-remove-doneastringent-notes)
+- **A hotter charge with lower power** [S0026](../sources/S0026-home-barista-kaleido-m10-astringent-roasts.md) [S0043](../sources/S0043-osorio-2022-cenicafe-initial-roast-temperature-sensory-quality.md). The first profile change to try if the new green still tastes "infamous". [Details](experiments-detail.md#7-charge-hotter-lower-power-does-it-remove-doneastringent-notes)
 - **Flat vs declining RoR before first crack** [S0002](../sources/S0002-skywiki-convection-vs-radiant.md) [S0008](../sources/S0008-rao-what-is-baked-coffee.md). [Details](experiments-detail.md#3-flat-vs-declining-ror-after-drying)
 - **A shorter middle phase:** first crack about 30 s sooner [S0063](../sources/S0063-cooper-eqmr-roast-level-flavour-profile-strategies-chart.md). [Details](experiments-detail.md#9-maillard-400-versus-330)
 - **A fan step with the heat held.** [Details](experiments-detail.md#8-a-fan-step-with-the-heat-held-is-it-airflow-or-just-speed)

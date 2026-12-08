@@ -152,6 +152,8 @@ development and weight loss.
 **Outcome:** if A or B removes it, you've saved yourself months of profile changes; if nothing does, it's in the roast or the green, and experiments 2, 3 and 9 are the next place to look.
 
 ## 12. Reference tasting — is it the coffee or the tasting? (added Build 15)
+**Status (Build 15 fix): not needed.** You drink store-bought coffee on the same setup and it tastes clearly different, so the flavour is in your coffee, not your brewing. Go straight to 13. The text below is kept for the record.
+
 *Eight cupped roasts, all with the "infamous" flavour, and cleaning, development, grind, storage, cooling and charred beans are ruled out (see [findings](findings.md)).*
 
 **Why:** "store-bought coffee tastes right on my setup" was never tested blind, side by side, on the same brew as your own roasts. Your own notes show the brew moves the verdict (id43 and id46 both read better on a V60 than in a side-by-side). A blind comparison against a known-good coffee is the cheapest way to split "my coffee" from "my tasting". Triangle-style blind tests are how professionals decide whether two coffees differ at all [S0056](../sources/S0056-cooper-hoos-2019-can-you-taste-the-roasting-system.md) [S0005](../sources/S0005-coffeemind-rate-of-rise-bad-reference.md). **Inference — test it.**
@@ -162,4 +164,5 @@ development and weight loss.
 ## 13. A different green, same plan (added Build 15)
 **Why:** the two coffees with the flavour (a Costa Rica natural and a Colombia washed) may share age, storage or supplier. The KB has no evidence yet on green age and cup clarity (see `gaps.md`), so this is a direct test. **Inference — test it.**
 **How:** a fresh-crop washed coffee from a different supplier, roasted on the id46 plan with nothing else changed; rest 10–14 days; taste blind beside id46 on the same brew. Log the supplier, crop year and purchase date of every green from now on.
+**Now the next step** (12 is not needed).
 **Outcome:** new coffee clean → it was the green; new coffee also "infamous" → it is the profile, and experiment 7 (hotter charge, lower power, small steps) is the first profile change to try.

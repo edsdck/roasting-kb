@@ -103,22 +103,19 @@ source files can refer to them. Updated 2026-12-08 (Build 15).*
 18. **A recurring off-flavour and flat cups in light lamp roasts** (high priority — from the owner's cups) —
     an unnamed "infamous" flavour, with bitterness, in all eight cupped roasts (0:41–2:14 development, two coffees,
     1–41 days rest; mildest in id43), and few clear flavours; described as smoky/ashy in id41 and id42.
-    **Ruled out by the owner (Builds 10–15):** brewing in general (store-bought tastes fine), grind, storage, cooling, charred
+    **Ruled out by the owner (Builds 10–15):** brewing (store-bought coffee tastes clearly different on the same setup), grind, storage, cooling, charred
     beans, roaster cleanliness (blind, id46 after a deep clean = id44 before) and a longer finish (blind, 2:14 vs 1:30).
     **Still open, in order:** (a) the green coffee — need evidence on green age/storage and cup clarity
     ("baggy", "past crop", papery/woody/hay notes), how to tell old green by eye or smell, and typical
-    shelf life of green at home; (b) the tasting — V60 vs side-by-side gave different verdicts twice;
-    need a simple home cupping/brew protocol for comparing roasts, and how water (hardness, alkalinity)
-    changes perceived bitterness and acidity in light roasts; (c) the first part of the profile — every
+    shelf life of green at home; (b) the first part of the profile — every
     recent roast shares charge ~180 °C, 70 → 80 % heater, first crack ~8:30 at ~181 °C (IR evidence on
-    charge/power and flat cups, see items 2, 10, 11). Also wanted: sensory vocabulary that maps a fault
+    charge/power and flat cups, see items 2, 10, 11). Lower priority: a simple home protocol for comparing roasts (V60 and side-by-side gave different verdicts twice). Also wanted: sensory vocabulary that maps a fault
     name to a cause (ashy/smoky, papery, woody, rubbery, vegetal, burnt sugar) — WCR lexicon, SCA wheel,
     Sweet Maria's cupping glossary. Angles: Home Roasters Skywalker threads ("bitter", "flat", "no flavour",
     "green age"), Home-Barista "past crop" / "baggy" threads, Sweet Maria's green-storage and
-    "aged coffee" pages, Royal Coffee crop-age articles, SCA water standard and Barista Hustle water
-    articles, Hoos on water and on green ageing.
+    "aged coffee" pages, Royal Coffee crop-age articles, Hoos on green ageing.
 
-Owner-side questions (not for the Gatherer): where and when did you buy the Colombia and Costa Rica greens, and do you know the crop year; which brew did you use in the 2026-11-29 blind tasting; is the store-bought coffee that tastes right a light roast; which pop did
+Owner-side questions (not for the Gatherer): where and when did you buy the Colombia and Costa Rica greens, and do you know the crop year; which pop did
 you mark as first crack on id40 (it read 173.8 °C, your lowest); can you place the "infamous" flavour
 in a family (ashy/smoky, rubbery, papery, vegetal, burnt sugar); how do you brew for tasting (grind,
 water temperature, ratio); do you pick out black beans after roasting; record two minutes of idle
