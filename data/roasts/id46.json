@@ -1,0 +1,474 @@
+{
+ "stem": "id46",
+ "date": "2026-11-22",
+ "title": "Colombia Striped Red Bourbon - Santa Barbara",
+ "roaster": "Skywalker V1",
+ "beans": "Colombia Striped Red Bourbon - Santa Barbara",
+ "unit": "C",
+ "weight_in": 350.0,
+ "weight_out": 301.0,
+ "weight_loss_pct": 14.0,
+ "charge_bt": 181.1,
+ "charge_et": null,
+ "tp_time": "1:02",
+ "tp_bt": 83.4,
+ "dry_time": "5:11",
+ "dry_bt": 144.8,
+ "fcs_time": "8:29",
+ "fcs_bt": 181.1,
+ "fcs_et": null,
+ "drop_time": "9:57",
+ "drop_bt": 192.2,
+ "drop_et": null,
+ "maillard_time": "3:18",
+ "dev_time": "1:29",
+ "dtr_pct": 14.8,
+ "ror_peak": 17.6,
+ "ror_at_fcs": 10.1,
+ "ror_fcs_plus60": 7.9,
+ "ror_at_drop": 4.0,
+ "whole_color": "",
+ "ground_color": "",
+ "density_gl": "",
+ "heater_at_charge": 70,
+ "heater_changes": 6,
+ "fan_changes": 3,
+ "roasting_notes": "1st roast after deep cleaning the roaster.\n\n* Charge 180 w/ 70% heater and 40% air\n* Increase heater to 80% @ BT 90 °C (just after TP)\n* Increase AIR to 50% @ BT 148 °C [~5:40]\n* Decrease heater to 70% @ BT 154 °C [~6:15]\n* Decrease heater to 65% @ BT 177 °C [~8:25]\n* Increase AIR to 70% @ 1C\n* Decrease heater to 48% @ 1C + 0:15\n* Decrease heater to 30% @ 1C + 0:35\n* Dev = 1:30, drop",
+ "cupping_notes": "Roast 46 is done after deep cleaning\n\nblind cupping:\n2026/11/29\n\nall 3 taste the same at around 10min mark\n\nAll have infamous flavour I feel like\n\n 44 and 46 have more acidity\n\n\n45 feels different feom other two\n\n44 has most acidity\n\n44 and 46 have citrus-ish flavours\n\nNot much flavours appeared. Feeling pretty disapponted\n\n\n\n2026/12/08\ndid a v60 test. acidity feels balanced. biterness is lower compared to blind tasting. no specific flavours.",
+ "events": [
+  {
+   "t": "0:03",
+   "sec": 3,
+   "type": "Fan",
+   "value": 40
+  },
+  {
+   "t": "0:03",
+   "sec": 3,
+   "type": "Heater",
+   "value": 70
+  },
+  {
+   "t": "1:07",
+   "sec": 67,
+   "type": "Heater",
+   "value": 80.0
+  },
+  {
+   "t": "5:24",
+   "sec": 324,
+   "type": "Fan",
+   "value": 50.0
+  },
+  {
+   "t": "5:54",
+   "sec": 354,
+   "type": "Heater",
+   "value": 70.0
+  },
+  {
+   "t": "8:03",
+   "sec": 483,
+   "type": "Heater",
+   "value": 65.0
+  },
+  {
+   "t": "8:31",
+   "sec": 511,
+   "type": "Fan",
+   "value": 70.0
+  },
+  {
+   "t": "8:48",
+   "sec": 528,
+   "type": "Heater",
+   "value": 48.0
+  },
+  {
+   "t": "9:05",
+   "sec": 545,
+   "type": "Heater",
+   "value": 30.0
+  },
+  {
+   "t": "10:30",
+   "sec": 630,
+   "type": "Heater",
+   "value": 0.0
+  }
+ ],
+ "curve": [
+  [
+   0.0,
+   181.1,
+   null,
+   12.4
+  ],
+  [
+   10.5,
+   147.3,
+   null,
+   -60.0
+  ],
+  [
+   21.0,
+   114.9,
+   null,
+   -136.1
+  ],
+  [
+   31.5,
+   96.9,
+   null,
+   -167.7
+  ],
+  [
+   42.0,
+   88.0,
+   null,
+   -100.5
+  ],
+  [
+   52.5,
+   84.1,
+   null,
+   -55.3
+  ],
+  [
+   63.0,
+   83.5,
+   null,
+   -23.2
+  ],
+  [
+   73.5,
+   84.5,
+   null,
+   -4.2
+  ],
+  [
+   84.0,
+   86.3,
+   null,
+   4.7
+  ],
+  [
+   94.5,
+   89.0,
+   null,
+   10.6
+  ],
+  [
+   105.0,
+   91.8,
+   null,
+   14.6
+  ],
+  [
+   115.5,
+   94.8,
+   null,
+   16.5
+  ],
+  [
+   126.0,
+   97.9,
+   null,
+   17.0
+  ],
+  [
+   136.5,
+   100.9,
+   null,
+   17.0
+  ],
+  [
+   147.0,
+   103.8,
+   null,
+   17.2
+  ],
+  [
+   157.5,
+   106.8,
+   null,
+   17.3
+  ],
+  [
+   168.0,
+   109.5,
+   null,
+   16.2
+  ],
+  [
+   178.5,
+   112.4,
+   null,
+   16.2
+  ],
+  [
+   189.0,
+   115.2,
+   null,
+   16.1
+  ],
+  [
+   199.5,
+   118.0,
+   null,
+   16.5
+  ],
+  [
+   210.0,
+   120.7,
+   null,
+   15.6
+  ],
+  [
+   220.5,
+   123.3,
+   null,
+   15.5
+  ],
+  [
+   231.0,
+   125.6,
+   null,
+   14.7
+  ],
+  [
+   241.5,
+   128.5,
+   null,
+   15.4
+  ],
+  [
+   252.0,
+   130.9,
+   null,
+   14.4
+  ],
+  [
+   262.5,
+   133.2,
+   null,
+   14.1
+  ],
+  [
+   273.0,
+   135.6,
+   null,
+   13.4
+  ],
+  [
+   283.5,
+   138.4,
+   null,
+   14.6
+  ],
+  [
+   294.0,
+   140.9,
+   null,
+   14.7
+  ],
+  [
+   304.5,
+   143.5,
+   null,
+   14.9
+  ],
+  [
+   315.0,
+   145.8,
+   null,
+   14.2
+  ],
+  [
+   325.5,
+   148.0,
+   null,
+   13.7
+  ],
+  [
+   336.0,
+   150.3,
+   null,
+   12.9
+  ],
+  [
+   346.5,
+   152.6,
+   null,
+   13.1
+  ],
+  [
+   357.0,
+   154.5,
+   null,
+   12.7
+  ],
+  [
+   367.5,
+   156.6,
+   null,
+   11.9
+  ],
+  [
+   378.0,
+   158.7,
+   null,
+   11.9
+  ],
+  [
+   388.5,
+   160.6,
+   null,
+   11.6
+  ],
+  [
+   399.0,
+   162.4,
+   null,
+   10.8
+  ],
+  [
+   409.5,
+   164.3,
+   null,
+   10.6
+  ],
+  [
+   420.0,
+   166.1,
+   null,
+   10.5
+  ],
+  [
+   430.5,
+   167.9,
+   null,
+   10.3
+  ],
+  [
+   441.0,
+   169.7,
+   null,
+   10.1
+  ],
+  [
+   451.5,
+   171.6,
+   null,
+   10.0
+  ],
+  [
+   462.0,
+   173.2,
+   null,
+   10.3
+  ],
+  [
+   472.5,
+   174.9,
+   null,
+   9.9
+  ],
+  [
+   483.0,
+   176.8,
+   null,
+   10.1
+  ],
+  [
+   493.5,
+   178.5,
+   null,
+   9.7
+  ],
+  [
+   504.0,
+   180.2,
+   null,
+   10.2
+  ],
+  [
+   514.5,
+   182.2,
+   null,
+   10.3
+  ],
+  [
+   525.0,
+   184.2,
+   null,
+   10.8
+  ],
+  [
+   535.5,
+   185.8,
+   null,
+   10.4
+  ],
+  [
+   546.0,
+   187.5,
+   null,
+   9.8
+  ],
+  [
+   556.5,
+   189.2,
+   null,
+   9.7
+  ],
+  [
+   567.0,
+   190.2,
+   null,
+   8.1
+  ],
+  [
+   577.5,
+   190.9,
+   null,
+   6.1
+  ],
+  [
+   588.0,
+   191.7,
+   null,
+   5.0
+  ],
+  [
+   598.5,
+   192.2,
+   null,
+   3.7
+  ],
+  [
+   609.0,
+   185.3,
+   null,
+   -11.5
+  ],
+  [
+   619.5,
+   172.2,
+   null,
+   -41.7
+  ]
+ ],
+ "axes": {
+  "ymin": 0,
+  "ymax": 275,
+  "zmin": 0,
+  "zmax": 25
+ },
+ "markers": {
+  "CHARGE": 0.0,
+  "DRY": 310.5,
+  "FCs": 508.5,
+  "DROP": 597.0
+ }
+}

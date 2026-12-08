@@ -1,7 +1,7 @@
 # Gaps — what the Gatherer should look for next
 
 *Maintained by the Builder. Roughly most important first; numbers are kept stable between builds so
-source files can refer to them. Updated 2026-11-20 (Build 11).*
+source files can refer to them. Updated 2026-12-08 (Build 15).*
 
 1. **Very short development — controlled sensory evidence below 1:15, and the "degrees above first
    crack" idea** (Build 8: S0065 reaches 1:15 at Agtron 75 with a trained panel — body flat, sweetness
@@ -23,7 +23,7 @@ source files can refer to them. Updated 2026-11-20 (Build 11).*
    "Roasting on a Kaleido" (2026-01), Kaleido Sniper thread, kaleidoroasters.com manual-mode article;
    Hoos "Tipping and its Avoidance"; Keys to the Shop RoR #18 and the Springer far-infrared paper
    (both needs-manual); Skywalker Discord summaries.
-3. **Skywalker at 350 g with cupping notes** — the owner now has five cupped roasts (all bitter, id43 least; see item 18), but no other owner's 350 g V1 cup notes — still no V1 350 g profile with cup notes (S0027 has impressions only; recipes are 250 g). Angles: Home Roasters threads 7105
+3. **Skywalker at 350 g with cupping notes** — the owner now has eight cupped roasts (all with the same off-flavour, id43 least; see item 18), but no other owner's 350 g V1 cup notes — still no V1 350 g profile with cup notes (S0027 has impressions only; recipes are 250 g). Angles: Home Roasters threads 7105
    and 7103; HiBean community light-roast profiles; Nirecue videos; TomPoland's V1 review video;
    Roastetta Skywalker V1 entries with notes.
 4. **Why first crack reads different on one machine** — probe depth moved one Quest by ~11 °C
@@ -100,16 +100,25 @@ source files can refer to them. Updated 2026-11-20 (Build 11).*
     between a Diedrich and a Loring. Need a replication or any matched-profile test that includes a
     small radiant or hot-air roaster, and the Cooper/Hoos follow-up material.
 
-18. **Bitterness and a recurring off-flavour in light lamp roasts** (new, high priority — from the owner's cups) —
-    bitterness in all four cupped roasts (0:41–1:30 development, two coffees, 1–41 days rest; mildest in id43)
-    plus a recurring unnamed flavour with a bitter aftertaste, described as smoky/ashy in id41 and id42, and the owner now questions his grind size (Build 9); a first coarser-grind test did not cut bitterness (Build 10); store-bought coffee tastes fine on his setup, so brewing is unlikely (Build 11). New angle: roaster cleanliness — chaff/oil build-up in the drum, chimney and chaff tray as a cause of smoky/ashy bitterness on lamp roasters, and cleaning intervals and methods for the Skywalker. Also wanted: recommended grind/recipe for light roasts on a V60 and what over-extraction vs under-extraction tastes like. Need: what makes short light roasts
-    bitter (charred/tipped beans, smoke or chaff on radiant roasters, quakers, extraction), any
-    sensory vocabulary for "ashy/smoky" vs "roasty" faults, and Skywalker/Kaleido owners reporting
-    bitterness with fixes. Angles: Home Roasters Skywalker threads (search "bitter", "smoke",
-    "chaff"), Home-Barista "bitter light roast", Hoos "Tipping and its Avoidance", Sweet Maria's
-    cupping glossary, SCA flavour wheel / WCR sensory lexicon entries for ashy, smoky, rubber.
+18. **A recurring off-flavour and flat cups in light lamp roasts** (high priority — from the owner's cups) —
+    an unnamed "infamous" flavour, with bitterness, in all eight cupped roasts (0:41–2:14 development, two coffees,
+    1–41 days rest; mildest in id43), and few clear flavours; described as smoky/ashy in id41 and id42.
+    **Ruled out by the owner (Builds 10–15):** brewing in general (store-bought tastes fine), grind, storage, cooling, charred
+    beans, roaster cleanliness (blind, id46 after a deep clean = id44 before) and a longer finish (blind, 2:14 vs 1:30).
+    **Still open, in order:** (a) the green coffee — need evidence on green age/storage and cup clarity
+    ("baggy", "past crop", papery/woody/hay notes), how to tell old green by eye or smell, and typical
+    shelf life of green at home; (b) the tasting — V60 vs side-by-side gave different verdicts twice;
+    need a simple home cupping/brew protocol for comparing roasts, and how water (hardness, alkalinity)
+    changes perceived bitterness and acidity in light roasts; (c) the first part of the profile — every
+    recent roast shares charge ~180 °C, 70 → 80 % heater, first crack ~8:30 at ~181 °C (IR evidence on
+    charge/power and flat cups, see items 2, 10, 11). Also wanted: sensory vocabulary that maps a fault
+    name to a cause (ashy/smoky, papery, woody, rubbery, vegetal, burnt sugar) — WCR lexicon, SCA wheel,
+    Sweet Maria's cupping glossary. Angles: Home Roasters Skywalker threads ("bitter", "flat", "no flavour",
+    "green age"), Home-Barista "past crop" / "baggy" threads, Sweet Maria's green-storage and
+    "aged coffee" pages, Royal Coffee crop-age articles, SCA water standard and Barista Hustle water
+    articles, Hoos on water and on green ageing.
 
-Owner-side questions (not for the Gatherer):  which pop did
+Owner-side questions (not for the Gatherer): where and when did you buy the Colombia and Costa Rica greens, and do you know the crop year; which brew did you use in the 2026-11-29 blind tasting; is the store-bought coffee that tastes right a light roast; which pop did
 you mark as first crack on id40 (it read 173.8 °C, your lowest); can you place the "infamous" flavour
 in a family (ashy/smoky, rubbery, papery, vegetal, burnt sugar); how do you brew for tasting (grind,
 water temperature, ratio); do you pick out black beans after roasting; record two minutes of idle

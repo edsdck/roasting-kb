@@ -2,6 +2,20 @@
 
 Every change the Builder makes to the knowledge base, newest first.
 
+## 2026-12-08 — Build 15: blind tasting, cleaning roast id46
+Sources integrated: none (no new sources) · Roasts parsed: 1 new (id46) · Cupping notes: 1 new file (id46, covering the 2026-11-29 blind tasting of id44/id45/id46 and a 2026-12-08 V60)
+- **ROASTS** [findings](skywalker/findings-detail.md#id46-colombia-2026-11-22-the-cleaning-roast) — id46 (Colombia, first roast after a deep clean, id44's plan) added: first crack 8:29 (id44 8:25), development 1:29, +11.1 °C above first crack, loss 14.0 %. Third run of the plan (n = 3), and the clean drum ran the same.
+- **ROASTS** [findings](skywalker/findings.md#blind-tasting-result-id44-id45-id46) — blind tasting result: id46 ≈ id44 (acidic, citrus-ish), id45 different with less acidity; the "infamous" flavour was in all three. Cupped roasts table now n = 8; medians refreshed (n = 46).
+- **CORRECT** [findings](skywalker/findings.md) — was: "The longer roast tasted better both times so far" and "Still open: the roaster itself (never cleaned)" → now: the 1:00 vs 1:30 lead stands (two non-blind pairs), but 1:30 vs 2:14 blind gave no winner; roaster cleanliness ruled out. Reason: owner's blind tasting of 2026-11-29.
+- **EXTEND** [Experiments](skywalker/experiments.md) — the clean-and-taste plan replaced by its result and a new next step: a blind reference tasting against a good bought light roast on the same brew (no roasting), then one roast of a different green on the same plan. Logging checklist adds the brew per tasting and the green's supplier, crop year and purchase date.
+- **EXTEND** [Experiments — background](skywalker/experiments-detail.md) — results added to experiment 2 (2:15 arm) and 11 (arm D, cleaning); new experiments 12 (reference tasting) [S0056](sources/S0056-cooper-hoos-2019-can-you-taste-the-roasting-system.md) [S0005](sources/S0005-coffeemind-rate-of-rise-bad-reference.md) and 13 (different green, same plan).
+- **EXTEND** [Development § Skywalker](kb/development.md) — cups so far n = 8 with the blind 1:30 vs 2:14 result [S0006](sources/S0006-alstrup-2020-development-time-sensory.md) [S0065](sources/S0065-alstrup-sca-body-roast-degree-development-time.md).
+- **CORRECT** [Defects § Skywalker](kb/defects.md) — was: "the roaster has never been cleaned, so a before/after cleaning test is the next thing to try" → now: cleaning changed nothing (blind); next is a reference tasting. Reason: owner's blind tasting.
+- **EXTEND** [Temperature adjustment](kb/temperature-adjustment.md) — anchor re-checked with 46 roasts: median first crack still 184.5 °C, no re-fit.
+- **EXTEND** `gaps.md` — item 18 rewritten: what is ruled out, and three open causes in order (green age, tasting/water, the profile's first part) with search angles; item 3 count; new owner questions (green supplier and crop year, brew used in the blind tasting, whether the reference store-bought coffee is a light roast).
+- **FIX** `tools/roastlog.py` — roasting notes showed `\xb0C` instead of "°C" (id44–id46); the parser now converts it and the pages are regenerated.
+- **SKIP** `inbox/` — not a Builder input; its three PDFs appear to be already extracted as S0048, S0063 and S0064. Left for the Gatherer to move to `inbox/done/`.
+
 ## 2026-11-20 — Build 14: experiments page rewritten as a plain checklist
 - **EXTEND** [Experiments](skywalker/experiments.md) — owner found the status board with numbered experiments and "arms" unusable. Rewritten as: this weekend (clean the roaster, roast the id44 plan once, with the plan written out), a tasting day (about 2026-12-05, id44 vs id45 vs the cleaning roast, with an if/then table), the logging checklist, what is already done, and a short list of later ideas. The numbering and full reasoning stay in [Experiments — background](skywalker/experiments-detail.md).
 - **EXTEND** [Findings](skywalker/findings.md) — "Do next" matched to the new page. Links of the form "experiment N" in other pages now point to the background page.

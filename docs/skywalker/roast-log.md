@@ -1,9 +1,10 @@
 # Roast log
 
-*45 roasts, newest first, generated from Artisan files. Click a date for the curve, phases, heater/fan changes and cupping notes.*
+*46 roasts, newest first, generated from Artisan files. Click a date for the curve, phases, heater/fan changes and cupping notes.*
 
 | Date | Coffee | g | Loss % | FC | Dev | DTR % | Drop °C | Cupped |
 |---|---|---|---|---|---|---|---|---|
+| [2026-11-22](roasts/id46.md) | Colombia Striped Red Bourbon - Santa Bar | 350 | 14.0 | 8:29 | 1:29 | 14.8 | 192.2 | ✓ |
 | [2026-11-20](roasts/id45.md) | Colombia Santa Barbara Washed | 350 | 15.1 | 8:54 | 2:14 | 20.0 | 200.5 |  |
 | [2026-11-20](roasts/id44.md) | Colombia Santa Barbara Washed | 350 | 13.7 | 8:25 | 1:30 | 15.1 | 193.8 |  |
 | [2026-11-08](roasts/id43.md) | Costa Rica Sarchimor | 350 | 14.6 | 8:33 | 1:30 | 14.9 | 196.2 | ✓ |
